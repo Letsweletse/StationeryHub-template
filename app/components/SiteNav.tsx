@@ -9,7 +9,7 @@ export default function SiteNav() {
     const up = () => setCount(readBasket().reduce((a, l) => a + l.qty, 0));
     up(); return onBasket(up);
   }, []);
-  const links = [['/price-list', 'Price list'], ['/quote', 'Instant quote'], ['/suppliers', 'Suppliers'], ['/quote#international', 'International']];
+  const links = [['/price-list', 'Price list'], ['/quote', 'Instant quote'], ['/suppliers', 'Suppliers'], ['/quote#international', 'International'], ['/pay', 'Pay']];
   return (
     <header className="sticky top-0 z-40 border-b border-black/10 bg-[#f0ede8]/95 backdrop-blur-xl">
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-10">
